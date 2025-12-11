@@ -23,3 +23,5 @@
 |18|Typescript|420 / 1186|
 |19|Typescript|585 / 491|
 |20|Typescript|933 / 503|
+|21| | |
+|22|Typescript| |
