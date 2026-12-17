@@ -11,13 +11,13 @@ Whatever I feel like today. But it will most likely either be Java, Python, C++,
 
 ![](https://img.shields.io/badge/stars%20⭐-0-yellow)
 
-<h3><a href="2025/README.md">2025</a></h3>
+<h3>2025</h3>
 
 ![](https://img.shields.io/badge/stars%20⭐-2-yellow)
 
-<h3><a href="2024/README.md">2024</a></h3>
+<h3>2024</h3>
 
-![](https://img.shields.io/badge/stars%20⭐-40-yellow)
+![](https://img.shields.io/badge/stars%20⭐-41-yellow)
 
 <h3><a href="2023/README.md">2023</a></h3>
 
