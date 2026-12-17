@@ -1,38 +1,23 @@
 # My Advent of Code Solutions
 
-![](https://img.shields.io/badge/Total%20stars%20⭐-487-yellow)
+![](https://img.shields.io/badge/Total%20stars%20⭐-514-yellow)
 
 ## What language do I use?
 Whatever I feel like today. But it will most likely either be Java, Python, C++, TypeScript or Haskell - Lets be honest with ourselfs, it will by TypeScript
 ### Percentage used
 ![Metrics](/visuals/github-metrics.svg)
 
-<h3>2024</h3>
+<h3><a href="2026/README.md">2026</a></h3>
+
+![](https://img.shields.io/badge/stars%20⭐-0-yellow)
+
+<h3><a href="2025/README.md">2025</a></h3>
+
+![](https://img.shields.io/badge/stars%20⭐-2-yellow)
+
+<h3><a href="2024/README.md">2024</a></h3>
 
 ![](https://img.shields.io/badge/stars%20⭐-40-yellow)
-
-|Day|Language|
-|--|--|
-|1|TypeScript|
-|2|TypeScript|
-|3|TypeScript|
-|4|TypeScript|
-|5|TypeScript|
-|6|TypeScript|
-|7|TypeScript|
-|8|TypeScript|
-|9|TypeScript|
-|10|TypeScript|
-|11|TypeScript|
-|12|TypeScript|
-|13|TypeScript|
-|14|TypeScript|
-|15|TypeScript|
-|16|TypeScript|
-|17|TypeScript|
-|18|TypeScript|
-|19|TypeScript|
-
 
 <h3><a href="2023/README.md">2023</a></h3>
 
